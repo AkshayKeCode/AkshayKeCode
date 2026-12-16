@@ -1,21 +1,14 @@
-<p align="center">
-  <img src="banner.svg" alt="gm, I'm Akshay. Product Ops and QA." width="100%"/>
-</p>
+# Hey, I’m Akshay 👋
 
-### 👨‍💻 What I do
+I work in **Product Ops and QA** at a Web3 banking company, helping people use stablecoins through credit cards and international banking rails. 
 
-**Product Ops and QA at a Web3 internet banking company.**
+**130K+ signups** and processed **$77M+ in volume**.
 
-Making **stablecoins usable with credit cards, international banking rails and more**.
-
-Scaling across **100K+ signups** and **$68M+ in volume**.
-
-I make sure what ships works, and keep the product running smoothly for real users. **UAT, Design, Functionality and clean code**.
+I review designs, run UAT, and test features end to end before they ship. 
 
 ### 🛠️ Building on the side
 
-Building personal finance tools, working on **optimising AI agents** and workflows.
-
+I build personal finance tools and tinker with AI agents to make everyday workflows easier.
 ### 🎮 Off the clock
 
 Watching F1, playing basketball and trying out **new tech gadgets**.
